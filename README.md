@@ -12,6 +12,10 @@ Repository: https://github.com/YossyTommy/vp-liberation-polyuria
 from a local folder; every row-level intermediate is written to a working folder that is excluded
 from version control.
 
+Analyses added during peer review (revision R1) are in `revision_r1/`; see `revision_r1/README.md`. The manuscript items
+named below (Supplementary Table S1-S26, Supplementary Figure S1-S5) refer to the original submission; the revised
+manuscript has Supplementary Tables S1-S18 and Supplementary Figures S1-S2.
+
 ## Repository layout
 
 ```

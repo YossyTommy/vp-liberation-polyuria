@@ -1,5 +1,23 @@
 # Changelog
 
+
+## Revision R1 (analyses added during peer review)
+
+### Added
+
+* `revision_r1/`: post hoc analyses added during peer review (diuretic exposure before time zero and exclusion
+  of exposed stays, intravenous loop diuretic dose strata, stays without vasopressor reinitiation, reinitiation
+  by first agent, arterial pressure and fluid intake after time zero, stays excluded for urine charting), with
+  `revision_r1/README.md`. The submitted pipeline is imported unchanged.
+
+### Changed
+
+* `README.md`: pointer to `revision_r1/`.
+
+### Removed
+
+* Nothing.
+
 ## 2026-11-20 - additions for the revised manuscript
 
 The primary pipeline of the first public version is unchanged: every file of that version except `README.md` is
